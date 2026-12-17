@@ -27,12 +27,12 @@ def test_can_brew_special_true(): # TC3
   # Assert
   assert result is True
 
-def test_can_brew_special_false(): # TC4
+def test_brew_status_under_extracted(): # TC4
   # Arrange
   coffee_grams = 10
   brew_minutes = 0
   # Act
-  result = can_brew(coffee_grams, water_temp)
+  result = can_brew(coffee_grams, brew_minutes)
   # Assert
   assert result is "under-extracted"
   
